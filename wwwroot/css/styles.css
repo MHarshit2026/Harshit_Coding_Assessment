@@ -1,0 +1,194 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  margin: 0;
+  background: #eef0f7;
+  color: #241f47;
+}
+
+header {
+  background: #4b3f72;
+  color: white;
+  padding: 1.25rem 2rem;
+}
+
+header h1 {
+  margin: 0 0 0.75rem 0;
+  font-size: 1.4rem;
+}
+
+.tabs {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.tab-btn {
+  background: rgba(255, 255, 255, 0.15);
+  border: none;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.tab-btn.active {
+  background: white;
+  color: #4b3f72;
+  font-weight: bold;
+}
+
+main {
+  max-width: 940px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.tab-panel {
+  display: none;
+}
+
+.tab-panel.active {
+  display: block;
+}
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+#filterBox {
+  padding: 0.55rem 0.75rem;
+  width: 280px;
+  border: 1px solid #c9c4de;
+  border-radius: 20px;
+}
+
+.legend {
+  display: flex;
+  gap: 1.25rem;
+  font-size: 0.85rem;
+}
+
+.dot {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  margin-right: 0.4rem;
+  vertical-align: middle;
+}
+
+.dot.expiring {
+  background: #e57373;
+}
+
+.dot.low-stock {
+  background: #ffd54f;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 1px 4px rgba(36, 31, 71, 0.1);
+}
+
+th, td {
+  text-align: left;
+  padding: 0.7rem 1rem;
+}
+
+th {
+  background: #4b3f72;
+  color: white;
+  font-weight: 500;
+}
+
+tbody tr {
+  border-bottom: 1px solid #eee;
+}
+
+tbody tr.expiring {
+  background: #fbe3e3;
+}
+
+tbody tr.low-stock {
+  background: #fff3d6;
+}
+
+h2 {
+  margin-top: 2.5rem;
+  font-size: 1.15rem;
+}
+
+#drugForm {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  background: white;
+  padding: 1.25rem;
+  border-radius: 10px;
+  box-shadow: 0 1px 4px rgba(36, 31, 71, 0.1);
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  font-size: 0.85rem;
+}
+
+.field-wide {
+  grid-column: 1 / -1;
+}
+
+.field input {
+  padding: 0.55rem;
+  border: 1px solid #c9c4de;
+  border-radius: 6px;
+  font-family: inherit;
+}
+
+.primary-btn {
+  grid-column: 1 / -1;
+  padding: 0.65rem;
+  background: #4b3f72;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.primary-btn:hover {
+  background: #392f59;
+}
+
+.sell-btn {
+  padding: 0.35rem 0.7rem;
+  border: none;
+  border-radius: 6px;
+  background: #6a5acd;
+  color: white;
+  cursor: pointer;
+  font-size: 0.8rem;
+}
+
+.sell-btn:hover {
+  background: #56469f;
+}
+
+#formStatus {
+  font-size: 0.85rem;
+  margin-top: 0.6rem;
+}

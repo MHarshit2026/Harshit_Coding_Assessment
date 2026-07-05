@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>ABC Pharmacy Inventory</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header>
+    <h1>ABC Pharmacy Inventory</h1>
+    <nav class="tabs">
+      <button class="tab-btn active" data-tab="inventory">Inventory</button>
+      <button class="tab-btn" data-tab="ledger">Transactions</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inventory" class="tab-panel active">
+      <div class="toolbar">
+        <input type="search" id="filterBox" placeholder="Filter by name or brand..." />
+        <div class="legend">
+          <span><i class="dot expiring"></i>Expiring &lt; 30 days</span>
+          <span><i class="dot low-stock"></i>Stock &lt; 10</span>
+        </div>
+      </div>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Brand</th>
+            <th>Expiry</th>
+            <th>Qty</th>
+            <th>Price</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody id="inventoryBody"></tbody>
+      </table>
+
+      <template id="rowTemplate">
+        <tr>
+          <td class="cell-name"></td>
+          <td class="cell-brand"></td>
+          <td class="cell-expiry"></td>
+          <td class="cell-qty"></td>
+          <td class="cell-price"></td>
+          <td><button class="sell-btn">Record Sale</button></td>
+        </tr>
+      </template>
+
+      <h2>Register a Drug</h2>
+      <form id="drugForm">
+        <div class="field">
+          <label for="fullName">Full Name</label>
+          <input id="fullName" required />
+        </div>
+        <div class="field">
+          <label for="brand">Brand</label>
+          <input id="brand" required />
+        </div>
+        <div class="field">
+          <label for="expiryDate">Expiry Date</label>
+          <input id="expiryDate" type="date" required />
+        </div>
+        <div class="field">
+          <label for="quantity">Quantity</label>
+          <input id="quantity" type="number" min="0" required />
+        </div>
+        <div class="field">
+          <label for="price">Price</label>
+          <input id="price" type="number" min="0" step="0.01" required />
+        </div>
+        <div class="field field-wide">
+          <label for="notes">Notes</label>
+          <input id="notes" />
+        </div>
+        <button type="submit" class="primary-btn">Save Drug</button>
+      </form>
+      <p id="formStatus"></p>
+    </section>
+
+    <section id="ledger" class="tab-panel">
+      <table>
+        <thead>
+          <tr>
+            <th>Drug</th>
+            <th>Qty Sold</th>
+            <th>Total</th>
+            <th>Sold At</th>
+          </tr>
+        </thead>
+        <tbody id="ledgerBody"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

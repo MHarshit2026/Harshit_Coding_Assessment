@@ -1,0 +1,47 @@
+[
+  {
+    "Id": 1,
+    "FullName": "Azithromycin 500mg",
+    "Notes": "Antibiotic, 3-day course",
+    "ExpiryDate": "2026-07-18T00:00:00",
+    "Quantity": 35,
+    "Price": 62.00,
+    "Brand": "Alkem"
+  },
+  {
+    "Id": 2,
+    "FullName": "Metformin 500mg",
+    "Notes": "For blood sugar control",
+    "ExpiryDate": "2027-04-20T00:00:00",
+    "Quantity": 7,
+    "Price": 14.40,
+    "Brand": "Lupin"
+  },
+  {
+    "Id": 3,
+    "FullName": "Omeprazole 20mg",
+    "Notes": "Acid reflux relief",
+    "ExpiryDate": "2026-07-25T00:00:00",
+    "Quantity": 60,
+    "Price": 22.10,
+    "Brand": "Torrent"
+  },
+  {
+    "Id": 4,
+    "FullName": "Multivitamin Tablets",
+    "Notes": "Daily nutrition supplement",
+    "ExpiryDate": "2028-01-01T00:00:00",
+    "Quantity": 150,
+    "Price": 9.99,
+    "Brand": "Dr. Reddy's"
+  },
+  {
+    "Id": 5,
+    "FullName": "Loratadine 10mg",
+    "Notes": "Non-drowsy allergy relief",
+    "ExpiryDate": "2027-09-09T00:00:00",
+    "Quantity": 4,
+    "Price": 11.50,
+    "Brand": "Mankind"
+  }
+]
